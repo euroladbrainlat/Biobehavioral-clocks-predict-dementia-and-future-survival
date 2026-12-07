@@ -23,8 +23,6 @@ The code is organized into logical directories matching the different stages of 
 
 ### 1. Main Analysis Pipelines (`Code/`)
 
-* **`Stats_Report/`**: Descriptive demographics and statistical tables.
-  * [Descriptive_Statistics_and_Demographics.ipynb](Code/Stats_Report/Descriptive_Statistics_and_Demographics.ipynb) — Cohort summary statistics, sample demographics, and table generation.
 * **`Wave1/`**: Age prediction and BBAG estimation for the baseline cohort.
   * [Wave1_BBAG_Model-A_Full.ipynb](Code/Wave1/Wave1_BBAG_Model-A_Full.ipynb) — Model A age prediction (all features).
   * [Wave1_BBAG_Model-B_Cognitive-Negative.ipynb](Code/Wave1/Wave1_BBAG_Model-B_Cognitive-Negative.ipynb) — Model B age prediction (excluding cognitive diagnostic inputs).
